@@ -1,0 +1,13 @@
+Model,Target Scale,Best Params,R2 Score,MAE ($),RMSE ($)
+Random Forest,Log Transformed,"{'max_depth': 6, 'min_samples_split': 2, 'n_estimators': 200}",0.8813499395090133,2034.8909305742666,4183.874476493918
+XGBoost,Original,"{'learning_rate': 0.05, 'max_depth': 3, 'n_estimators': 100}",0.8810068514628854,2392.7082433972714,4189.919147414409
+Gradient Boosting,Original,"{'learning_rate': 0.05, 'max_depth': 3, 'n_estimators': 100}",0.8809309885767498,2385.067786658741,4191.254555029207
+XGBoost,Log Transformed,"{'learning_rate': 0.05, 'max_depth': 3, 'n_estimators': 100}",0.8773514699985382,1995.2489264007113,4253.787964664881
+Gradient Boosting,Log Transformed,"{'learning_rate': 0.05, 'max_depth': 3, 'n_estimators': 100}",0.876092782245346,2021.3106877425478,4275.559623608924
+Random Forest,Original,"{'max_depth': 4, 'min_samples_split': 2, 'n_estimators': 100}",0.8745604613711616,2530.9053026807214,4301.915628114963
+Lasso,Original,{'alpha': 10.0},0.8624893379276992,2662.1055393047623,4504.150060038413
+Ridge,Original,{'alpha': 0.1},0.8606783532574354,2695.555512851777,4533.712370702377
+Linear Regression,Original,{},0.8602703412619184,2703.6945546365,4540.3461449016595
+Linear Regression,Log Transformed,{},0.798292602700436,2817.252982714474,5455.13593680364
+Ridge,Log Transformed,{'alpha': 0.1},0.7974583427309916,2817.1581264209285,5466.405492560791
+Lasso,Log Transformed,{'alpha': 0.01},0.6950564601851471,3087.304701213245,6707.402727586191
